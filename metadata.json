@@ -1,0 +1,7 @@
+{
+  "name": "TubeViral AI Studio",
+  "description": "An all-in-one AI content optimizer that generates viral titles, custom thumbnails, scripts with TTS voiceovers, and full SEO metadata for videos.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
